@@ -1,5 +1,5 @@
 import { createRouter, createWebHistory, type RouteRecordRaw } from "vue-router";
-import NewJokes from "./views/Home.vue";
+import NewJokes from "./views/NewJokes.vue";
 import Favourites from "./views/Favourites.vue";
 import OwnJokes from "./views/OwnJokes.vue";
 import About from "./views/About.vue";
