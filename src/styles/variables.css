@@ -1,0 +1,23 @@
+:root {
+  /* Kleuren */
+  --color-primary: #4CAF50;
+  --color-secondary: #F9A825;
+  --color-bg: #F5F5F5;
+  --color-text: #212121;
+  --color-subtext: #616161;
+
+  /* Icons */
+  --color-fav: #FF5252;
+  --color-rating: #FFD600;
+
+  /* Lettertype */
+  --font-main: Inter, Segoe UI, system-ui, sans-serif;
+  --h1: 2rem;
+  --h2: 1.5rem;
+  --body: 1rem;
+  --subtext: 0.875rem;
+
+  /* Layout */
+  --radius: 10px;
+  --shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
