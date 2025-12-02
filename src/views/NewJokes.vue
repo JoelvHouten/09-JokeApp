@@ -42,9 +42,10 @@ onMounted(() => {
 
 <template>
   <section>
-    <h1>Nieuwe grap</h1>
-    <button @click="loadJoke">Nieuwe grap</button>
+    <h1>Nieuwe Grap</h1>
+    <p>Welkom bij de Joke App. Deze site maakt gebruik van de JokeApi v2 om grappen op te halen. Gebruik het filter om bepaalde grappen uit te sluiten.</p>
     <!-- Joke alleen renderen als de value niet null is en de joke doorgeven als prop aan JokeCard-->
     <JokeCard v-if="joke" :joke="joke" />
+    <button @click="loadJoke">Nieuwe grap</button>
   </section>
 </template>

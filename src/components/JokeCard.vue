@@ -61,7 +61,7 @@ function toggleFavourite() {
 <style scoped>
 .card {
   padding: 1.5rem;
-  background: white;
+  background: var(--color-bg);
   border-radius: 12px;
   box-shadow: 0 2px 6px rgba(0,0,0,.1);
   color: #212121;
@@ -73,5 +73,6 @@ function toggleFavourite() {
   font-size: 1.6rem;
   cursor: pointer;
   color: #FF5252;
+  background: white;
 }
 </style>

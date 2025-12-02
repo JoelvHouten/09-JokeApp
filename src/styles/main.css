@@ -2,10 +2,9 @@
 
 body {
   font-family: var(--font-main);
-  background: var(--color-bg);
-  color: var(--color-text);
+  background: #d9d9d9;
   margin: 0 auto;
-  width: 70%;
+  width: 80%;
   padding: 1.5rem;
   text-align: center;
 }
@@ -14,16 +13,19 @@ h1 {
   font-size: var(--h1);
   margin-bottom: 1rem;
   font-weight: 700;
+  color: var(--color-text);
 }
 
 h2 {
   font-size: var(--h2);
   margin-bottom: 0.75rem;
   font-weight: 600;
+  color: var(--color-text);
 }
 
 p {
   font-size: var(--body);
+  color: var(--color-subtext);
 }
 
 small,
@@ -47,4 +49,11 @@ button {
 
 button:hover {
   background: #43a047;
+}
+
+@media (max-width: 1400px) {
+  body {
+    width: 90%;
+    margin: 0 auto;
+  }
 }
