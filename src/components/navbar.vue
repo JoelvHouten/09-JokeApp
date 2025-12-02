@@ -1,0 +1,58 @@
+<template>
+  <nav class="navbar">
+    <div class="logo">Jokes App</div>
+
+    <div class="links">
+      <router-link to="/" class="nav-link">Home</router-link>
+      <router-link to="/Favourites" class="nav-link">Favourites</router-link>
+      <router-link to="/OwnJokes" class="nav-link">About</router-link>
+      <router-link to="/About" class="nav-link">About</router-link>
+    </div>
+  </nav>
+</template>
+
+
+<style scoped>
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 20px;
+  background: var(--color-bg);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+
+  font-family: var(--font-main);
+}
+
+.logo {
+  font-size: var(--h2);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--color-text);
+  font-size: var(--body);
+  padding: 6px 0;
+  transition: 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--color-primary);
+}
+
+.router-link-active {
+  color: var(--color-primary);
+  font-weight: 600;
+  border-bottom: 2px solid var(--color-primary);
+  padding-bottom: 3px;
+}
+</style>
