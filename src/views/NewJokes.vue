@@ -51,7 +51,8 @@ onMounted(() => {
   <main class="page">
     <section>
       <h1>Laad een grap 🤣</h1>
-      <p>Welkom bij de Joke App. Deze site maakt gebruik van de JokeApi v2 om grappen op te halen. Gebruik het filter om bepaalde grappen uit te sluiten. Klik op het hartje om de grap op te slaan als favoriet.</p>
+      <p>Deze site maakt gebruik van de JokeApi v2 om grappen op te halen. Gebruik het filter om bepaalde grappen uit te sluiten.<br>
+        Klik op het hartje om de grap op te slaan als favoriet. En geef met de sterren de grap een beoordeling.</p>
 
       <div class="filters">
 
@@ -71,13 +72,12 @@ onMounted(() => {
           <select v-model="selectedLanguage">
             <option :value="JokeLanguage.English">Engels</option>
             <option :value="JokeLanguage.German">Duits</option>
-            <option :value="JokeLanguage.French">Frans</option>
           </select>
         </div>
 
         <div class="filter-group">
           <label>Zoekwoord</label>
-          <input type="text" v-model="searchTerm" placeholder="Bijv: 'dog', 'Java'..." />
+          <input type="text" v-model="searchTerm" placeholder="Bijvoorbeeld: 'dog', 'Java'..." />
         </div>
 
         <div class="filter-group checkbox">

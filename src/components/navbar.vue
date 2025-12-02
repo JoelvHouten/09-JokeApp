@@ -22,12 +22,13 @@
   box-shadow: var(--shadow);
   border-radius: var(--radius);
   font-family: var(--font-main);
+  height: 35px;
 }
 
 .logo {
   font-size: var(--h2);
-  font-weight: 600;
-  color: var(--color-primary);
+  font-weight: 700;
+  color: var(--color-secondary);
 }
 
 .links {
@@ -49,7 +50,6 @@
 
 .router-link-active {
   color: var(--color-primary);
-  font-weight: 600;
   border-bottom: 2px solid var(--color-primary);
   padding-bottom: 3px;
 }
