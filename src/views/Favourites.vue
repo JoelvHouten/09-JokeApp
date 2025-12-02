@@ -4,6 +4,7 @@ import type { JokeSingle } from "../types/joke"
 
 // type definitie die later wordt gevuld met de favorieten die in de local storage zijn opgeslagen
 const favourites = ref<JokeSingle[]>([])
+const ratings = ref<Record<number, number>>({})
 const loading = ref(true)
 
 // Laad alle favorieten uit localstorage
@@ -11,6 +12,7 @@ function loadFavourites() {
   loading.value = true
 
   const favs: JokeSingle[] = JSON.parse(localStorage.getItem("favourites") || "[]")
+  ratings.value = JSON.parse(localStorage.getItem("ratings") || "{}")
 
   favourites.value = favs
   loading.value = false
@@ -48,6 +50,17 @@ onMounted(() => {
         <div class="content-row">
           <p class="joke">{{ j.joke }}</p>
 
+          <div class="rating">
+            <span
+              v-for="n in 5"
+              :key="n"
+              class="star"
+              :class="{ active: n <= (ratings[j.id] || 0) }"
+            >
+              ★
+            </span>
+          </div>
+
           <button class="remove-btn" @click="removeFavourite(j.id)" aria-label="Remove favourite">
             ❌
           </button>
@@ -84,11 +97,7 @@ onMounted(() => {
 }
 
 .content-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
   width: 100%;
-  gap: 15px;
 }
 
 .joke {
@@ -109,5 +118,18 @@ onMounted(() => {
 
 .remove-btn:hover {
   transform: scale(1.2);
+}
+
+.rating {
+  margin-top: 0.5rem;
+}
+
+.star {
+  font-size: 3rem;
+  color: #cccccc;
+}
+
+.star.active {
+  color: gold;
 }
 </style>
