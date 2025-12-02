@@ -14,7 +14,12 @@ function loadFavourites() {
   const favs: JokeSingle[] = JSON.parse(localStorage.getItem("favourites") || "[]")
   ratings.value = JSON.parse(localStorage.getItem("ratings") || "{}")
 
-  favourites.value = favs
+  // rating toevoegen als die ontbreekt
+  favourites.value = favs.map(f => ({
+    ...f,
+    rating: ratings.value[f.id] ?? f.rating ?? 0
+  }))
+
   loading.value = false
 }
 
@@ -50,12 +55,13 @@ onMounted(() => {
         <div class="content-row">
           <p class="joke">{{ j.joke }}</p>
 
+          <!-- alleen tonen, niet klikbaar -->
           <div class="rating">
             <span
               v-for="n in 5"
               :key="n"
               class="star"
-              :class="{ active: n <= (ratings[j.id] || 0) }"
+              :class="{ active: n <= (ratings[j.id] ?? j.rating ?? 0) }"
             >
               ★
             </span>
