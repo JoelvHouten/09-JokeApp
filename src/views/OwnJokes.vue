@@ -154,7 +154,7 @@ onMounted(() => {
 }
 
 textarea {
-  width: 98%;
+  width: 90%;
   height: 120px;
   padding: 12px;
   font-size: 1rem;
