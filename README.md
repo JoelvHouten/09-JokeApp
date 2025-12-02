@@ -1,4 +1,4 @@
-# Blok 2 - Opdracht 2
+# Blok 2 - Opdracht 2 
 
 # JokeApp — Vue 3 + TypeScript
 
