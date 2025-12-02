@@ -4,23 +4,21 @@ body {
   font-family: var(--font-main);
   background: #d9d9d9;
   margin: 0 auto;
-  width: 80%;
+  width: 60%;
   padding: 1.5rem;
   text-align: center;
 }
 
 h1 {
   font-size: var(--h1);
-  margin-bottom: 1rem;
-  font-weight: 700;
-  color: var(--color-text);
+  color: var(--color-primary);
+  margin-bottom: 20px;
 }
 
 h2 {
   font-size: var(--h2);
-  margin-bottom: 0.75rem;
-  font-weight: 600;
-  color: var(--color-text);
+  color: var(--color-primary);
+  margin-bottom: 10px;
 }
 
 p {

@@ -5,8 +5,8 @@ import OwnJokes from "./views/OwnJokes.vue";
 import About from "./views/About.vue";
 
 const routes: RouteRecordRaw[] = [
-  { path: '/', redirect: '/new' },
-  { path: '/new', name: 'NewJokes', component: NewJokes },
+  { path: '/', redirect: '/newjokes' },
+  { path: '/newjokes', name: 'NewJokes', component: NewJokes },
   { path: '/favourites', name: 'Favourites', component: Favourites },
   { path: '/own', name: 'OwnJokes', component: OwnJokes },
   { path: '/about', name: 'About', component: About },

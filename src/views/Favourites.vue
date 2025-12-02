@@ -59,15 +59,7 @@ onMounted(() => {
 
 <style scoped>
 .page {
-  width: min(1200px, 90%);
   margin: 0 auto;
-  padding: 20px;
-}
-
-h1 {
-  font-size: var(--h1);
-  color: var(--color-primary);
-  margin-bottom: 20px;
 }
 
 .loading,
@@ -82,7 +74,7 @@ h1 {
 }
 
 .card {
-  background: white;
+  background: var(--color-bg);
   padding: 20px;
   min-height: 90px;
   border-radius: var(--radius);
@@ -107,7 +99,7 @@ h1 {
 }
 
 .remove-btn {
-  background: transparent;
+  background: white;
   border: none;
   font-size: 1.4rem;
   cursor: pointer;

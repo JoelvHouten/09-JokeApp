@@ -22,7 +22,6 @@ watch(
   { immediate: true }
 )
 
-
 function toggleFavourite() {
   if (!props.joke) return
 
@@ -31,12 +30,12 @@ function toggleFavourite() {
   const exists = favs.find((f: JokeSingle) => f.id === props.joke!.id)
 
   if (exists) {
-    // remove
+    // verwijderen van een grap uit de favorieten
     const updated = favs.filter((f: JokeSingle) => f.id !== props.joke!.id)
     localStorage.setItem("favourites", JSON.stringify(updated))
     isFavourite.value = false
   } else {
-    // add full joke
+    // Toevoegen van een grap aan favorieten.
     favs.push(props.joke)
     localStorage.setItem("favourites", JSON.stringify(favs))
     isFavourite.value = true
@@ -75,4 +74,9 @@ function toggleFavourite() {
   color: #FF5252;
   background: white;
 }
+
+.fav-btn:hover{
+  background: #ff52522c;
+}
+
 </style>

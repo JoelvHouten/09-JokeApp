@@ -48,68 +48,62 @@ onMounted(() => {
 </script>
 
 <template>
-  <section>
-    <h1>Laad een grap</h1>
-    <p>Welkom bij de Joke App. Deze site maakt gebruik van de JokeApi v2 om grappen op te halen. Gebruik het filter om bepaalde grappen uit te sluiten.</p>
+  <main class="page">
+    <section>
+      <h1>Laad een grap 🤣</h1>
+      <p>Welkom bij de Joke App. Deze site maakt gebruik van de JokeApi v2 om grappen op te halen. Gebruik het filter om bepaalde grappen uit te sluiten. Klik op het hartje om de grap op te slaan als favoriet.</p>
 
-    <div class="filters">
+      <div class="filters">
 
-      <div class="filter-group">
-        <label>Categorie</label>
-        <select v-model="selectedCategory">
-          <option :value="JokeCategory.ANY">Alle</option>
-          <option :value="JokeCategory.PROGRAMING">Programming</option>
-          <option :value="JokeCategory.MISC">Misc</option>
-          <option :value="JokeCategory.DARK">Dark</option>
-          <option :value="JokeCategory.PUN">Pun</option>
-        </select>
+        <div class="filter-group">
+          <label>Categorie</label>
+          <select v-model="selectedCategory">
+            <option :value="JokeCategory.ANY">Alle</option>
+            <option :value="JokeCategory.PROGRAMING">Programming</option>
+            <option :value="JokeCategory.MISC">Misc</option>
+            <option :value="JokeCategory.DARK">Dark</option>
+            <option :value="JokeCategory.PUN">Pun</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Taal</label>
+          <select v-model="selectedLanguage">
+            <option :value="JokeLanguage.English">Engels</option>
+            <option :value="JokeLanguage.German">Duits</option>
+            <option :value="JokeLanguage.French">Frans</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Zoekwoord</label>
+          <input type="text" v-model="searchTerm" placeholder="Bijv: 'dog', 'Java'..." />
+        </div>
+
+        <div class="filter-group checkbox">
+          <label><input type="checkbox" v-model="safeMode" /> Safe mode</label>
+        </div>
+
+        <div class="filter-group checkbox">
+          <label><input type="checkbox" value="nsfw" v-model="selectedFlags" />Exclude NSFW</label>
+          <label><input type="checkbox" value="racist" v-model="selectedFlags" />Exclude Racist</label>
+          <label><input type="checkbox" value="sexist" v-model="selectedFlags" />Exclude Sexist</label>
+        </div>
+
+        <button class="primary" @click="loadJoke" :disabled="loading">
+          {{ loading ? "Laden..." : "Nieuwe grap" }}
+        </button>
       </div>
 
-      <div class="filter-group">
-        <label>Taal</label>
-        <select v-model="selectedLanguage">
-          <option :value="JokeLanguage.English">Engels</option>
-          <option :value="JokeLanguage.German">Duits</option>
-          <option :value="JokeLanguage.French">Frans</option>
-        </select>
-      </div>
-
-      <div class="filter-group">
-        <label>Zoekwoord</label>
-        <input type="text" v-model="searchTerm" placeholder="Bijv: 'dog', 'Java'..." />
-      </div>
-
-      <div class="filter-group checkbox">
-        <label><input type="checkbox" v-model="safeMode" /> Safe mode</label>
-      </div>
-
-      <div class="filter-group checkbox">
-        <label><input type="checkbox" value="nsfw" v-model="selectedFlags" />Exclude NSFW</label>
-        <label><input type="checkbox" value="racist" v-model="selectedFlags" />Exclude Racist</label>
-        <label><input type="checkbox" value="sexist" v-model="selectedFlags" />Exclude Sexist</label>
-      </div>
-
-      <button class="primary" @click="loadJoke" :disabled="loading">
-        {{ loading ? "Laden..." : "Nieuwe grap" }}
-      </button>
-    </div>
-
-    <JokeCard v-if="joke" :joke="joke" />
-  </section>
+      <JokeCard v-if="joke" :joke="joke" />
+    </section>
+  </main>
 </template>
 
 
 <style scoped>
 .page {
-  padding: 1.5rem;
-  max-width: 800px;
   margin: auto;
-}
-
-h1 {
-  font-size: var(--h1);
-  color: var(--color-text);
-  margin-bottom: 1rem;
 }
 
 .filters {
