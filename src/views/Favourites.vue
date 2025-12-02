@@ -33,9 +33,9 @@ onMounted(() => {
 
 <template>
   <main class="page">
-    <h1>Favourites ❤️</h1>
+    <h1>Favorieten ❤️</h1>
 
-    <p v-if="loading" class="loading">Loading favourites...</p>
+    <p v-if="loading" class="loading">Favorieten Laden...</p>
 
     <!-- Mocht er nog geen favorieten lokaal opgeslagen zijn dan melding -->
     <p v-else-if="favourites.length === 0" class="empty">
