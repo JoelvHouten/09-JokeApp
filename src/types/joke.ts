@@ -6,6 +6,7 @@ export interface JokeSingle {
   id: number
   safe: boolean
   lang: string
+  rating?: number
   flags: {
     nsfw: boolean
     religious: boolean

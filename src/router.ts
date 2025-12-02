@@ -8,7 +8,7 @@ const routes: RouteRecordRaw[] = [
   { path: '/', redirect: '/newjokes' },
   { path: '/newjokes', name: 'NewJokes', component: NewJokes },
   { path: '/favourites', name: 'Favourites', component: Favourites },
-  { path: '/own', name: 'OwnJokes', component: OwnJokes },
+  { path: '/ownjokes', name: 'OwnJokes', component: OwnJokes },
   { path: '/about', name: 'About', component: About },
 ];
 

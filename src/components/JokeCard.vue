@@ -95,7 +95,7 @@ function setRating(stars: number) {
 }
 
 .fav-btn {
-  margin: 0px 0px 10px 0px;
+  margin: 0px 0px 20px 0px;
   background: none;
   border: none;
   font-size: 1.6rem;
@@ -122,9 +122,5 @@ function setRating(stars: number) {
 
 .star.active {
   color: gold;
-}
-
-.star:hover {
-  transform: scale(1.2);
 }
 </style>
