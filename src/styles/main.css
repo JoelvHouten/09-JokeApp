@@ -59,3 +59,20 @@ button:hover {
     margin: 0 auto;
   }
 }
+
+@media (max-width: 500px) {
+  .navbar{
+    padding: 12px 8px 12px 8px !important;
+  }
+
+  .nav-link{
+    font-size:10pt !important;
+  }
+
+  .logo{
+    font-size:15pt !important;
+  }
+}
+
+
+ 
