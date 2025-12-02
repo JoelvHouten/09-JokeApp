@@ -4,8 +4,10 @@ body {
   font-family: var(--font-main);
   background: var(--color-bg);
   color: var(--color-text);
-  margin: 0;
+  margin: 0 auto;
+  width: 70%;
   padding: 1.5rem;
+  text-align: center;
 }
 
 h1 {
@@ -40,6 +42,7 @@ button {
   font-size: 1rem;
   transition: background 0.2s;
   box-shadow: var(--shadow);
+  margin: 20px;
 }
 
 button:hover {
