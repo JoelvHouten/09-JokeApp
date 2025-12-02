@@ -24,23 +24,23 @@ watch(
 
 
 function toggleFavourite() {
-  // Niet uitvoeren wanneer er geen grap geladen is
   if (!props.joke) return
 
-  // Haal het item uit local storage en als deze leeg is met een leeg object beginnen
   const favs = JSON.parse(localStorage.getItem("favourites") || "[]")
 
-  // Controleren of de grap al een favoriet is zo niet toevoegen
-  if (isFavourite.value) {
-    const index = favs.indexOf(props.joke.id)
-    if (index !== -1) favs.splice(index, 1)
-  } else {
-    favs.push(props.joke.id)
-  }
+  const exists = favs.find((f: JokeSingle) => f.id === props.joke!.id)
 
-  // Nieuwe lijst opslaan in localstorage en UI updaten
-  localStorage.setItem("favourites", JSON.stringify(favs))
-  isFavourite.value = !isFavourite.value
+  if (exists) {
+    // remove
+    const updated = favs.filter((f: JokeSingle) => f.id !== props.joke!.id)
+    localStorage.setItem("favourites", JSON.stringify(updated))
+    isFavourite.value = false
+  } else {
+    // add full joke
+    favs.push(props.joke)
+    localStorage.setItem("favourites", JSON.stringify(favs))
+    isFavourite.value = true
+  }
 }
 </script>
 

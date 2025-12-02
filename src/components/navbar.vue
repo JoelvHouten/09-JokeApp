@@ -4,9 +4,9 @@
 
     <div class="links">
       <router-link to="/" class="nav-link">Home</router-link>
-      <router-link to="/Favourites" class="nav-link">Favourites</router-link>
-      <router-link to="/OwnJokes" class="nav-link">About</router-link>
-      <router-link to="/About" class="nav-link">About</router-link>
+      <router-link to="/Favourites" class="nav-link">Favorieten</router-link>
+      <router-link to="/OwnJokes" class="nav-link">Nieuwe Grap</router-link>
+      <router-link to="/About" class="nav-link">Over</router-link>
     </div>
   </nav>
 </template>

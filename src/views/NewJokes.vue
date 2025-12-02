@@ -49,7 +49,7 @@ onMounted(() => {
 
 <template>
   <section>
-    <h1>Nieuwe Grap</h1>
+    <h1>Laad een grap</h1>
     <p>Welkom bij de Joke App. Deze site maakt gebruik van de JokeApi v2 om grappen op te halen. Gebruik het filter om bepaalde grappen uit te sluiten.</p>
 
     <div class="filters">
