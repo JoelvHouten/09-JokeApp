@@ -1,42 +1,47 @@
-# 09-JokeApp
+# Blok 2 - Opdracht 2 
 
-This template should help get you started developing with Vue 3 in Vite.
+# JokeApp — Vue 3 + TypeScript
 
-## Recommended IDE Setup
+Een kleine Vue.js-applicatie waarin je grappen kunt ophalen via de **JokeAPI**, je eigen grappen kunt toevoegen en favoriete grappen kunt beheren via **localStorage**. De app gebruikt **Vue Router**, **TypeScript**, component-gebaseerde opbouw en een eenvoudige styleguide.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## ✨ Functionaliteiten
 
-## Recommended Browser Setup
+- Willekeurige grappen ophalen via de **JokeAPI**
+- Grappen filteren op categorie, taal, type en flags
+- Grappen opslaan als favoriet (localStorage)
+- Grappen beoordelen met sterren (1 t/m 5)
+- Eigen grappen toevoegen en opslaan
+- Favorieten en eigen grappen bekijken
+- Navigeren tussen pagina’s met **Vue Router**
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 📄 Pagina's (Views)
 
-## Type Support for `.vue` Imports in TS
+- **Home** – Haal nieuwe grappen op en filter ze
+- **Favorieten** – Toon opgeslagen favoriete grappen
+- **Nieuwe Grap** – Voeg je eigen grap toe en bekijk de lijst
+- **Over** – Informatie over de app en gebruikte technieken
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## 🛠️ Gebruikte technologieën
 
-## Customize configuration
+- **Vue 3** met Composition API  
+- **TypeScript**
+- **Vue Router**
+- **JokeAPI (https://v2.jokeapi.dev)**
+- **localStorage** voor favorieten en ratings
+- **Computed properties, watchers en lifecycle hooks**
 
-See [Vite Configuration Reference](https://vite.dev/config/).
 
-## Project Setup
+## 🚀 Installatie
 
-```sh
+# Dependencies installeren
 npm install
-```
 
-### Compile and Hot-Reload for Development
-
-```sh
+# Start development server
 npm run dev
-```
 
-### Type-Check, Compile and Minify for Production
-
-```sh
+# Voor productie build
 npm run build
-```
+
+## 💡 Over dit project
+
+# Dit project is bedoeld om te oefenen met API’s, TypeScript, componentarchitectuur, routing en statebeheer via localStorage. De app volgt een eenvoudige styleguide voor consistent ontwerp.
