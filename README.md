@@ -37,10 +37,10 @@ Een kleine Vue.js-applicatie waarin je grappen kunt ophalen via de **JokeAPI**, 
 
 ## 🚀 Installatie
 
-## Dependencies installeren
+#### Dependencies installeren
 npm install
 
-## Start development server
+#### Start development server
 npm run dev
 
 ## 💡 Over dit project
