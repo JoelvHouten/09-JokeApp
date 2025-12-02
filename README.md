@@ -4,6 +4,10 @@
 
 Een kleine Vue.js-applicatie waarin je grappen kunt ophalen via de **JokeAPI**, je eigen grappen kunt toevoegen en favoriete grappen kunt beheren via **localStorage**. De app gebruikt **Vue Router**, **TypeScript**, component-gebaseerde opbouw en een eenvoudige styleguide.
 
+## Screenshot van de App
+
+![Screenshot van de app](public/screenshot.png)
+
 ## ✨ Functionaliteiten
 
 - Willekeurige grappen ophalen via de **JokeAPI**
@@ -33,15 +37,12 @@ Een kleine Vue.js-applicatie waarin je grappen kunt ophalen via de **JokeAPI**, 
 
 ## 🚀 Installatie
 
-# Dependencies installeren
+## Dependencies installeren
 npm install
 
-# Start development server
+## Start development server
 npm run dev
-
-# Voor productie build
-npm run build
 
 ## 💡 Over dit project
 
-# Dit project is bedoeld om te oefenen met API’s, TypeScript, componentarchitectuur, routing en statebeheer via localStorage. De app volgt een eenvoudige styleguide voor consistent ontwerp.
+Dit project is bedoeld om te oefenen met API’s, TypeScript, componentarchitectuur, routing en statebeheer via localStorage. De app volgt een eenvoudige styleguide voor consistent ontwerp.
