@@ -51,8 +51,10 @@ onMounted(() => {
   <main class="page">
     <section>
       <h1>Laad een grap 🤣</h1>
-      <p>Deze site maakt gebruik van de JokeApi v2 om grappen op te halen. Gebruik het filter om bepaalde grappen uit te sluiten.<br>
-        Klik op het hartje om de grap op te slaan als favoriet. En geef met de sterren de grap een beoordeling.</p>
+      <p>
+        Deze site maakt gebruik van de JokeApi v2 om grappen op te halen. Gebruik het filter om bepaalde grappen uit te sluiten.<br>
+        Klik op het hartje om de grap op te slaan als favoriet. En geef met de sterren de grap een beoordeling.
+      </p>
 
       <div class="filters">
 
@@ -108,7 +110,7 @@ onMounted(() => {
 
 .filters {
   background: var(--color-bg);
-  padding: 1rem;
+  padding: 2rem;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   display: flex;

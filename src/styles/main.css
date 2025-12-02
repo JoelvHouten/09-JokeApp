@@ -49,6 +49,10 @@ button:hover {
   background: #43a047;
 }
 
+.page{
+  padding: 10px 0px 10px 0px;
+}
+
 @media (max-width: 1400px) {
   body {
     width: 90%;
